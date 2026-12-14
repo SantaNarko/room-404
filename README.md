@@ -38,7 +38,7 @@ The app is a single web page (`index.html`). [Nova Studio](https://github.com/Sa
 
 ## Windows installer
 
-The Windows installer is made with [Nova Setup](https://github.com/SantaNarko/nova-setup). It needs no administrator rights, replaces an older 404-kambarys installation, and adds 404-kambarys to **Settings → Apps** with an uninstaller. If Windows SmartScreen warns you, choose **More info → Run anyway**. See the [code signing policy](CODE_SIGNING.md).
+The Windows installer is made with [Nova Setup](https://github.com/SantaNarko/nova-setup). It needs no administrator rights, replaces an older 404 kambarys installation, and adds 404 kambarys to **Settings → Apps** with an uninstaller. If Windows SmartScreen warns you, choose **More info → Run anyway**. See the [code signing policy](CODE_SIGNING.md).
 
 ## License
 
